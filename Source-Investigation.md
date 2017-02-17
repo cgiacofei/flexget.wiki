@@ -1,21 +1,27 @@
 There are a few public torrent indexers that also have RSS feeds. I don't know if any are compatible with Sonarr and/or support personal RSS feeds but maybe this'll start you off.
 ## Current Sources
-**ExtraTorrent**
-**RARBG** 
-## Torrent Sites
-**ArenaBG**  
-**Demonoid**  
-
-**isoHunt**  
-**LimeTorrents**  
-**MkvCage**  
+| Site | Notes |
+| --- | :--- |
+| ExtraTorrent | Not yet actually tested. |
+| RARBG | Working fine so far. |
  
-**TPB**  
-**Torlock**  
-**Torrent**  
-**TorrentFunk**  
-**YourBittorrent**  
+## Torrent Sites
+| Site | Notes |
+| --- | :--- |
+| ArenaBG |  |
+| Demonoid |  |
+| isoHunt |  |
+| LimeTorrents |  |
+| MkvCage |  |
+| PirateBay | Should add this back in for TV shows. |
+| _Torlock_ | Site is fine RSS feeds don't seem to work. |
+| Torrent Downloads |  |
+| TorrentFunk |  |
+| YourBittorrent |  |
+
 ## Torrent Meta Search sites
-**BitSnoop**  
-**TorrentProject**  
-**Zooqle**  
+| Site | Notes |
+| --- | :--- |
+| BitSnoop |  |
+| TorrentProject |  |
+| Zooqle |  |
